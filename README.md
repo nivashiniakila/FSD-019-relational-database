@@ -112,3 +112,36 @@ This project demonstrates relational database design, data integrity, normalizat
 
 ## Author
 FSD-019 Student Project
+
+## Database Relationship Diagram Explanation
+
+1. Roles and Users:
+   One role can be assigned to many users.
+   Relationship: One-to-Many.
+
+2. Users and Bookings:
+   One customer can create multiple bookings.
+   Relationship: One-to-Many.
+
+3. Services and Bookings:
+   One service can be included in multiple bookings.
+   Relationship: One-to-Many.
+
+4. Bookings and Booking Status History:
+   One booking can have multiple status history records.
+   Relationship: One-to-Many.
+
+## Importance of Primary Keys and Foreign Keys
+
+Primary Keys uniquely identify records in each table.
+
+Foreign Keys connect related tables and maintain referential integrity.
+
+## Benefits of Relational Database Design
+
+- Reduces duplicate data.
+- Maintains data accuracy.
+- Makes searching easier.
+- Supports efficient reporting.
+- Maintains relationships between records.
+
